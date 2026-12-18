@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d756d"><meta name="description" content="Independent cloud transaction manager">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<title>Transaction Manager</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#172725;background:#f3f7f6;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{background:linear-gradient(135deg,#0d756d,#15998c);color:white;padding:20px 18px 22px;border-radius:0 0 24px 24px}
+.top{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:13px;background:#ffffff24;display:grid;place-items:center;font-size:22px}
+h1{font-size:20px;margin:0}header p{font-size:12px;color:#d9f7f1;margin:3px 0 0}
+main{max-width:1080px;margin:auto;padding:15px}
+.panel{background:white;border:1px solid #e2eae8;border-radius:17px;padding:15px;margin-bottom:14px;box-shadow:0 4px 18px #173c350b}
+h2{font-size:15px;margin:0 0 13px}.muted{color:#72817e;font-size:12px}
+button{border:0;border-radius:11px;padding:11px 13px;font:600 13px inherit;cursor:pointer}
+.primary{background:#0d756d;color:white}.soft{background:#e9f4f2;color:#145c56}.danger{background:#fff0ee;color:#a43c31}.outline{background:white;border:1px solid #d8e4e1;color:#31504b}
+button:disabled{opacity:.55;cursor:not-allowed}
+input,select,textarea{width:100%;min-width:0;border:1px solid #d6e1de;border-radius:11px;padding:12px;background:white;color:#172725;font:inherit;font-size:14px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#15998c;box-shadow:0 0 0 3px #15998c20}
+label{display:block;font-size:11px;font-weight:700;color:#586965;margin:0 0 6px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.field.wide{grid-column:1/-1}
+.actions,.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.submit{grid-column:1/-1;width:100%;padding:13px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-bottom:14px}
+.stat{background:#f7faf9;border:1px solid #e8efed;border-radius:13px;padding:12px;min-width:0}
+.stat span{display:block;color:#73817e;font-size:10px;margin-bottom:6px}.stat strong{font-size:16px;display:block;overflow-wrap:anywhere}
+.toolbar input{flex:1;min-width:145px}.toolbar select{width:auto;min-width:115px}
+.tablewrap{overflow:auto;border:1px solid #e7eeec;border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:12px}
+th{background:#f2f7f6;color:#53635f;text-align:left;font-size:10px;text-transform:uppercase;letter-spacing:.04em}
+th,td{padding:11px 10px;border-bottom:1px solid #edf1f0;white-space:nowrap}
+tr:last-child td{border-bottom:0}td.note{white-space:normal;min-width:100px;max-width:210px}
+.amount{text-align:right;font-variant-numeric:tabular-nums}.income{color:#087d55;font-weight:700}.expense{color:#b64c37;font-weight:700}
+.rowactions{display:flex;gap:5px}.rowactions button{padding:6px 8px;font-size:10px}
+.empty{text-align:center;padding:25px;color:#7b8986;font-size:13px}
+.hidden{display:none!important}.status{padding:10px 12px;border-radius:11px;background:#eff7f5;color:#235c54;font-size:12px;margin-bottom:12px}
+.status.error{background:#fff1ef;color:#a13b30}.status.warn{background:#fff8e8;color:#805a16}
+.modalback{position:fixed;inset:0;background:#102a2780;display:grid;place-items:center;padding:18px;z-index:10}
+.modal{background:white;border-radius:18px;padding:19px;width:min(100%,440px);max-height:90vh;overflow:auto}
+.modal h2{font-size:18px}.modal .field{margin-bottom:11px}
+.small{font-size:11px;line-height:1.5;color:#71807c}.userline{display:flex;align-items:center;gap:8px}
+@media(min-width:720px){main{padding:20px}.formgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.field.wide{grid-column:span 1}.submit{grid-column:1/-1}}
+@media(max-width:380px){main{padding:11px}.panel{padding:12px}.stats{gap:6px}.stat{padding:9px}.stat strong{font-size:13px}header{padding-left:14px}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="brand"><div class="logo">↗</div><div><h1>Transaction Manager</h1><p>Personal records · Cloud synced · Independent app</p></div></div><button id="accountBtn" class="outline hidden">Account</button></div></header>
+<main>
+<div id="setupNotice" class="status warn hidden">Connect your standalone Supabase project to start. Open Setup to add your project URL and publishable/anon key.</div>
+<div id="message" class="status hidden" role="status"></div>
+<section id="authPanel" class="panel hidden">
+<h2>Welcome</h2><p class="muted">Sign in or create an account to access your private transaction database.</p>
+<div class="formgrid">
+<div class="field wide"><label>Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+<div class="field wide"><label>Password</label><input id="password" type="password" autocomplete="current-password" placeholder="At least 6 characters"></div>
+<div class="actions wide"><button id="signIn" class="primary">Sign in</button><button id="signUp" class="soft">Create account</button><button id="openSetup" class="outline">Supabase setup</button></div>
+</div>
+<p class="small">Your data is isolated by account using Supabase Row Level Security. This app is not connected to Fymint Life.</p>
+</section>
+<div id="appArea" class="hidden">
+<section class="stats">
+<div class="stat"><span>Income total</span><strong id="incomeTotal" class="income">₹0</strong></div>
+<div class="stat"><span>Expense total</span><strong id="expenseTotal" class="expense">₹0</strong></div>
+<div class="stat"><span>Net balance</span><strong id="netTotal">₹0</strong></div>
+</section>
+<section class="panel">
+<h2 id="formTitle">Add transaction</h2>
+<form id="entryForm" class="formgrid" autocomplete="off">
+<div class="field"><label for="date">Date</label><input id="date" type="date" required></div>
+<div class="field"><label for="type">Type</label><select id="type"><option value="expense">Expense</option><option value="income">Income</option></select></div>
+<div class="field"><label for="title">Title</label><input id="title" placeholder="e.g. Grocery" required maxlength="140"></div>
+<div class="field"><label for="category">Category</label><input id="category" list="categoryOptions" placeholder="Select or type" value="No category"><datalist id="categoryOptions"></datalist></div>
+<div class="field"><label for="amount">Amount (₹)</label><input id="amount" type="number" inputmode="decimal" min="0.01" step="0.01" placeholder="0.00" required></div>
+<div class="field wide"><label for="note">Note</label><input id="note" placeholder="Optional note" maxlength="500"></div>
+<button class="primary submit" id="saveBtn" type="submit">Add transaction ↓</button>
+</form>
+</section>
+<section class="panel">
+<div class="toolbar" style="margin-bottom:12px"><h2 style="margin:0">Transactions</h2><span id="count" class="muted"></span></div>
+<div class="toolbar" style="margin-bottom:10px">
+<input id="search" placeholder="Search title, category or note…" aria-label="Search">
+<select id="typeFilter" aria-label="Filter type"><option value="">All types</option><option value="income">Income</option><option value="expense">Expense</option></select>
+<button id="refresh" class="soft">Refresh</button>
+</div>
+<div class="toolbar" style="margin-bottom:12px">
+<button id="copyAll" class="soft">Copy all rows</button><button id="exportCsv" class="soft">Export CSV</button>
+<button id="importStarter" class="outline">Import 179 starter rows</button>
+<button id="signOut" class="outline">Sign out</button>
+</div>
+<div class="tablewrap"><table><thead><tr><th>Date</th><th>Title</th><th>Type</th><th>Category</th><th class="amount">Amount</th><th>Note</th><th>Action</th></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty hidden">No transactions found.</div></div>
+<p class="small" style="margin:10px 0 0">New entries are saved to Supabase and appear at the top of the list. Copy all rows to paste into your spreadsheet.</p>
+</section>
+</div>
+</main>
+<div id="setupModal" class="modalback hidden"><div class="modal">
+<div class="toolbar" style="justify-content:space-between"><h2>Supabase connection</h2><button id="closeSetup" class="outline">Close</button></div>
+<p class="small">Create a Supabase project, run the included <b>supabase/schema.sql</b>, then paste the Project URL and publishable key (or legacy anon key). These are browser-safe keys; never paste a service_role secret.</p>
+<div class="field"><label>Project URL</label><input id="projectUrl" placeholder="https://your-project.supabase.co"></div>
+<div class="field"><label>Publishable / anon key</label><textarea id="projectKey" rows="3" placeholder="sb_publishable_… or eyJ…"></textarea></div>
+<div class="actions"><button id="saveSetup" class="primary">Save and connect</button><button id="clearSetup" class="outline">Clear settings</button></div>
+</div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="app.js"></script>
+</body></html>

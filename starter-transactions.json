@@ -1,0 +1,1434 @@
+[
+  {
+    "date": "2026-11-01",
+    "title": "salary",
+    "type": "income",
+    "category": "Other",
+    "amount": 37403.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Chicken Noodles",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 70.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "RBL Card Payment",
+    "type": "expense",
+    "category": "RBL Card",
+    "amount": 981.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Transport",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 222.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Liver Rice",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Recharge 1572",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 379.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 188.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Wife",
+    "type": "expense",
+    "category": "Wife",
+    "amount": 938.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Aunty",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 500.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Wife Salary",
+    "type": "expense",
+    "category": "Wife",
+    "amount": 608.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Jio Fiber",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 706.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 157.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-01",
+    "title": "Daru Party ðŸŽ‰",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 130.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-02",
+    "title": "L&T 2 wheeler",
+    "type": "expense",
+    "category": "Loan/EMI",
+    "amount": 3959.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-02",
+    "title": "Chowmin ",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 50.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-02",
+    "title": "Asha",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-02",
+    "title": "Muthoot Finance",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 1914.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-02",
+    "title": "Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 385.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Grocery BLR",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 522.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Dinner",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 50.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-03",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 331.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-04",
+    "title": "Colddrink",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 20.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-04",
+    "title": "Liver Rice",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 90.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-04",
+    "title": "Insurance Nov",
+    "type": "expense",
+    "category": "Insurance",
+    "amount": 595.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-05",
+    "title": "Family Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 1508.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-05",
+    "title": "DMI Finance",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 1500.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-05",
+    "title": "Liver Rice",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 150.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-06",
+    "title": "Gas",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 1000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-06",
+    "title": "Silver Ring",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 500.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-06",
+    "title": "Diwali Gift",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 198.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-06",
+    "title": "Medicine",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 117.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-07",
+    "title": "Office Samosa Snacks",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 80.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-07",
+    "title": "Diwali Purchase",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 253.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-07",
+    "title": "Transport",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-07",
+    "title": "Diwali Purchase",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 600.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-07",
+    "title": "Diwali Disco Light",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 175.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Tiffin",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 90.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Agarbatti",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 50.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Fire Crackers",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 1357.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Diwali Purchase",
+    "type": "expense",
+    "category": "Festival",
+    "amount": 527.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-08",
+    "title": "Grocery BLR ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 333.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-09",
+    "title": "Market Shopping",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 760.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-09",
+    "title": "Market+ Egg",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 150.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-10",
+    "title": "Recharge",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 199.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-10",
+    "title": "Chit Fund",
+    "type": "expense",
+    "category": "Loan/EMI",
+    "amount": 5000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-10",
+    "title": "BLR Rent",
+    "type": "expense",
+    "category": "BLR Rent",
+    "amount": 7500.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-10",
+    "title": "Fuel narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 331.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-11",
+    "title": "Muthoot Loan",
+    "type": "income",
+    "category": "No category",
+    "amount": 8731.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-11",
+    "title": "Muthoot Loan Paid",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 186.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-11",
+    "title": "Babu Dress",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 457.0,
+    "note": "Flipkart"
+  },
+  {
+    "date": "2026-11-11",
+    "title": "BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 162.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-12",
+    "title": "Train Ticket",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 700.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-12",
+    "title": "Breakfast",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 60.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-12",
+    "title": "Train Ticket",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 590.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "title": "Diya Cream",
+    "type": "expense",
+    "category": "Wife",
+    "amount": 497.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "title": "Dress For Birthday",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 1806.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "title": "Nishi Dress",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 1200.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-13",
+    "title": "Red Wine",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 118.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-14",
+    "title": "Zepto ",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 173.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-15",
+    "title": "Babu Birthday Cake",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 650.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-15",
+    "title": "BLR to Vijayawada Total Cost",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 516.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-15",
+    "title": "BAM Auto Fare",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 200.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-15",
+    "title": "Tiffin & Utilities ",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 220.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-15",
+    "title": "Bam Petroleum",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 130.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-15",
+    "title": "Party Decoration item",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 120.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Puri Train Ticket",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Bus to Puri",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 169.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Chudi Mummy Diya",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Food,Bus, Snacks, water",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 197.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Puri Return Ticket",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 300.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Sweet Puri",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 320.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Matar, Mat, Jeera",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 180.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Millenia cashback",
+    "type": "income",
+    "category": "No category",
+    "amount": 400.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Cash Withdrawal 1",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 500.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Cash Withdrawal II",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 499.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-16",
+    "title": "Return Auto",
+    "type": "expense",
+    "category": "Puri Visit",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-17",
+    "title": "Liku Return+ 80 Tfr",
+    "type": "income",
+    "category": "No category",
+    "amount": 1080.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-17",
+    "title": "Electricity Bill",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 1286.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-17",
+    "title": "Masala Chat",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 30.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-18",
+    "title": "Cost By Diya",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 5109.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Return Auto",
+    "type": "expense",
+    "category": "Babu Birthday",
+    "amount": 130.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Recharge",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 349.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-19",
+    "title": "BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 155.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-19",
+    "title": "Men's Day Biriyani",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 288.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-20",
+    "title": "Evening out",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 44.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-21",
+    "title": "BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 215.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-21",
+    "title": "Burger Party",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 189.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-22",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-22",
+    "title": "Grocery BLR ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 238.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-22",
+    "title": "Chicken leg",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 12.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Medicine for Diya",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 133.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-23",
+    "title": "Medicine, Food",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 102.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-24",
+    "title": "Medicine+ Gobi Rice",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 120.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Water Heater ",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 357.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Food & match",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 250.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Evening Spend",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Swiggy ",
+    "type": "expense",
+    "category": "Wife",
+    "amount": 85.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-26",
+    "title": "Water",
+    "type": "expense",
+    "category": "Unplanned",
+    "amount": 13.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Transfer 7321 ATOM 893 nilam",
+    "type": "income",
+    "category": "No category",
+    "amount": 8484.0,
+    "note": "Loan"
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-11-27",
+    "title": "Liver Rice",
+    "type": "expense",
+    "category": "Spend",
+    "amount": 20.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Vidhagdha Hotel",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 267.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Zepto BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 664.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Food",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 55.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "CC Fees",
+    "type": "expense",
+    "category": "Loan/EMI",
+    "amount": 709.0,
+    "note": "RBL Bank"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Liku",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 1000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Muthoot Finance BLR",
+    "type": "expense",
+    "category": "Loan/EMI",
+    "amount": 478.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Grocery BAM",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 1431.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 120.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Quess Salary",
+    "type": "income",
+    "category": "No category",
+    "amount": 40091.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Wife",
+    "type": "expense",
+    "category": "Wife",
+    "amount": 8484.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Recharge 1572",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 372.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Asha",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 2000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 282.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Lala",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 317.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Vegetables ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 172.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Uncategorized",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 141.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Evening Out ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 260.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Transport",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 115.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Insurance",
+    "type": "expense",
+    "category": "Insurance",
+    "amount": 595.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Food",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 60.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Haircut",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 120.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "BLR Grocery ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 408.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Food ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 30.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Google Billing Mail",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 55.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Bike Loan ",
+    "type": "expense",
+    "category": "Loan/EMI",
+    "amount": 3959.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "EPFO ",
+    "type": "income",
+    "category": "No category",
+    "amount": 4820.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Fuel Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Shoe ",
+    "type": "expense",
+    "category": "Wife",
+    "amount": 433.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Evening food ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 120.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-03",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Gas Bill ",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 1000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Evening Food",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 107.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
+    "title": "BLR Grocery ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 200.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Breakfast",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 60.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Lunch and Evening Snacks",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 140.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Water & Bindu",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 26.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Bam Rent",
+    "type": "expense",
+    "category": "Bam Rent",
+    "amount": 4000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Medicine",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 247.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Doctor Fee",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 150.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Medicine",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 280.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Bike Mirror and Maintenance",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 322.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Suraj ",
+    "type": "income",
+    "category": "No category",
+    "amount": 1000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Grocery BLR ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 157.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Jio Bill",
+    "type": "expense",
+    "category": "Utilities",
+    "amount": 708.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Swiggy Night order",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 126.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Return Asha",
+    "type": "income",
+    "category": "No category",
+    "amount": 1000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Cake & Curd",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 214.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "BLR RENT",
+    "type": "expense",
+    "category": "BLR Rent",
+    "amount": 9000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Fruit",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 340.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Food Delivery",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 195.0,
+    "note": "Swiggy"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 206.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Diya+Momo",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 160.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Food Delivery ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 170.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Momo ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 44.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-10",
+    "title": "BLR Grocery",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 204.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Chit Fund",
+    "type": "expense",
+    "category": "Loan/EMI",
+    "amount": 5000.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Chicken ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 150.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Cash converted Diya ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 100.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Food+water+Snacks",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 89.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "BLR Grocery ",
+    "type": "expense",
+    "category": "Grocery",
+    "amount": 267.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Swiggy order ",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 152.0,
+    "note": "Swiggy "
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Narsapura ",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 90.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Petrol+ Milk",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 112.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Skin Dr Moni",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 700.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Skin Dr Medicine",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 4087.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-14",
+    "title": "TATA Star market and meals",
+    "type": "expense",
+    "category": "Other Recovery",
+    "amount": 190.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Diya Loan Dec",
+    "type": "income",
+    "category": "No category",
+    "amount": 5736.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Narsapura",
+    "type": "expense",
+    "category": "Transport",
+    "amount": 110.0,
+    "note": ""
+  }
+]
